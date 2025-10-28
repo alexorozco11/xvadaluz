@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>XV Adaluz - Confirmación</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background-color: #ffffff;
+        color: #1A237E; /* Azul rey */
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        min-height: 100vh;
+        margin: 0;
+        padding: 20px;
+    }
+    h1 {
+        font-size: 2.5em;
+        color: #1A237E;
+        text-align: center;
+        margin-bottom: 10px;
+    }
+    p {
+        font-size: 1.2em;
+        color: #424242; /* Gris oscuro para detalles */
+        margin: 5px 0;
+        text-align: center;
+    }
+    .button {
+        background-color: #1A237E;
+        color: #C0C0C0; /* Plata */
+        border: none;
+        padding: 15px 25px;
+        margin: 15px;
+        font-size: 1em;
+        border-radius: 12px;
+        cursor: pointer;
+        transition: 0.3s;
+        text-decoration: none;
+        display: inline-block;
+    }
+    .button:hover {
+        background-color: #3949AB; /* Azul rey más claro */
+        color: #ffffff;
+    }
+    #thanks {
+        display: none;
+        font-size: 1.3em;
+        color: #1A237E;
+        margin-top: 20px;
+    }
+    .container {
+        text-align: center;
+        max-width: 500px;
+    }
+</style>
+</head>
+<body>
+<div class="container">
+    <h1>🎀 XV Adaluz 🎀</h1>
+    <p><strong>Lugar:</strong> Cesar Palace</p>
+    <p><strong>Fecha:</strong> 20 de diciembre de 2025</p>
+
+    <a class="button" id="confirmBtn" href="https://wa.me/5216624002317?text=Hola,+confirmo+mi+asistencia+al+XV+de+Adaluz+el+20+de+diciembre+en+Cesar+Palace" target="_blank">✅ Confirmar asistencia</a>
+    <a class="button" id="declineBtn" href="https://wa.me/5216624002317?text=Hola,+lamentablemente+no+podré+asistir+al+XV+de+Adaluz" target="_blank">❌ No podré asistir</a>
+
+    <p id="thanks">✨ Gracias por confirmar tu asistencia 💫</p>
+</div>
+
+<script>
+document.getElementById('confirmBtn').addEventListener('click', function() {
+    document.getElementById('thanks').style.display = 'block';
+});
+document.getElementById('declineBtn').addEventListener('click', function() {
+    document.getElementById('thanks').style.display = 'block';
+});
+</script>
+</body>
+</html>
